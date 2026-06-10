@@ -1,0 +1,162 @@
+{
+  "version": "0.4",
+  "title": "Header — Imagine Software",
+  "type": "header",
+  "content": [
+    {
+      "id": "hdr10001",
+      "elType": "section",
+      "settings": {
+        "sticky": "top",
+        "sticky_on": ["desktop", "tablet", "mobile"],
+        "sticky_effects_offset": 0,
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "padding": {
+          "unit": "px",
+          "top": "16",
+          "right": "0",
+          "bottom": "16",
+          "left": "0",
+          "isLinked": false
+        },
+        "box_shadow_box_shadow_type": "yes",
+        "box_shadow_box_shadow": {
+          "horizontal": 0,
+          "vertical": 2,
+          "blur": 12,
+          "spread": 0,
+          "color": "rgba(0,0,0,0.08)"
+        },
+        "z_index": 1000,
+        "custom_css": ".elementor-element-hdr10001 { transition: box-shadow 0.3s ease; } .elementor-element-hdr10001.e-sticky--active { box-shadow: 0 2px 12px rgba(0,0,0,0.10); }"
+      },
+      "elements": [
+        {
+          "id": "hdr10002",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "content_position": "middle",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "24",
+              "bottom": "0",
+              "left": "24",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "hdr10003",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://www.imagine-cs.com/OLD/wp-content/uploads/2020/02/Diseno-sin-titulo-1.png",
+                  "alt": "Imagine — 30 Aniversario"
+                },
+                "image_size": "custom",
+                "image_custom_dimension": {
+                  "width": 140,
+                  "height": ""
+                },
+                "link_to": "custom",
+                "link": {
+                  "url": "https://www.imagine-cs.com/",
+                  "is_external": false
+                },
+                "align": "left",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "32",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "hdr10004",
+              "elType": "widget",
+              "widgetType": "nav-menu",
+              "settings": {
+                "menu": "menu-principal",
+                "layout": "horizontal",
+                "submenu_indicator": "classic",
+                "align_items": "center",
+                "color_menu_item": "#1a1a2e",
+                "color_menu_item_hover": "#2563eb",
+                "color_menu_item_active": "#2563eb",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.9375
+                },
+                "typography_font_weight": "500",
+                "pointer": "underline",
+                "animation_duration": "0.3s",
+                "dropdown_padding": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "0",
+                  "bottom": "8",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "custom_css": ".elementor-element-hdr10004 .e-nav-menu__item { transition: color 0.2s ease; } .elementor-element-hdr10004 .e-nav-menu__item:hover { color: #2563eb; }"
+              },
+              "elements": []
+            },
+            {
+              "id": "hdr10005",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Contacta con nosotros",
+                "link": {
+                  "url": "https://www.imagine-cs.com/contacto.html",
+                  "is_external": false
+                },
+                "button_type": "info",
+                "background_color": "#2563eb",
+                "button_text_color": "#ffffff",
+                "border_radius": {
+                  "unit": "px",
+                  "top": 8,
+                  "right": 8,
+                  "bottom": 8,
+                  "left": 8,
+                  "isLinked": true
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.9375
+                },
+                "typography_font_weight": "600",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "20",
+                  "bottom": "12",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "hover_background_color": "#1d4ed8",
+                "custom_css": ".elementor-element-hdr10005 .elementor-button { transition: background-color 0.2s ease, transform 0.1s ease; } .elementor-element-hdr10005 .elementor-button:hover { background-color: #1d4ed8; transform: translateY(-1px); }"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {}
+}

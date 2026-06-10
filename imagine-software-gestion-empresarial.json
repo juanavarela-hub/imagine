@@ -1,0 +1,1656 @@
+{
+  "version": "0.4",
+  "title": "Imagine — Software de Gestión Empresarial",
+  "type": "page",
+  "content": [
+
+    {
+      "id": "pg_hero01",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#0f172a",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "min_height": {
+          "unit": "vh",
+          "size": 100
+        },
+        "height": "min-height",
+        "content_position": "middle",
+        "z_index": 1,
+        "custom_css": ".elementor-element-pg_hero01 { position: relative; overflow: hidden; } .elementor-element-pg_hero01 .hero-videobg { position: absolute; inset: 0; z-index: 0; overflow: hidden; } .elementor-element-pg_hero01 .hero-videobg video { width: 100%; height: 100%; object-fit: cover; opacity: 0.45; } .elementor-element-pg_hero01 .elementor-container { position: relative; z-index: 2; }"
+      },
+      "elements": [
+        {
+          "id": "pg_hero02",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "content_position": "middle",
+            "padding": {
+              "unit": "px",
+              "top": "140",
+              "right": "24",
+              "bottom": "120",
+              "left": "24",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "pg_hero03",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Software de gestión empresarial</p>",
+                "text_color": "rgba(255,255,255,0.7)",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.72
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.18
+                },
+                "typography_text_transform": "uppercase",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "16",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_hero04",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Toda tu empresa,<br>en un <em>solo lugar.</em>",
+                "header_size": "h1",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "vw",
+                  "size": 4.5
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.1
+                },
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": -0.02
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "24",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "custom_css": ".elementor-element-pg_hero04 em { font-style: italic; color: #93c5fd; }"
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_hero05",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Pedidos, proyectos, documentos, contabilidad y equipo. Sin aplicaciones sueltas. Sin datos duplicados.</p>",
+                "text_color": "rgba(255,255,255,0.72)",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 1.125
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.7
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "36",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_hero06",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Ver soluciones",
+                "link": {
+                  "url": "#soluciones",
+                  "is_external": false
+                },
+                "background_color": "#2563eb",
+                "button_text_color": "#ffffff",
+                "border_radius": {
+                  "unit": "px",
+                  "top": 8,
+                  "right": 8,
+                  "bottom": 8,
+                  "left": 8,
+                  "isLinked": true
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 1
+                },
+                "typography_font_weight": "600",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "14",
+                  "right": "28",
+                  "bottom": "14",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "hover_background_color": "#1d4ed8",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "12",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "custom_css": ".elementor-element-pg_hero06 .elementor-button { transition: background-color 0.2s ease, transform 0.15s ease; } .elementor-element-pg_hero06 .elementor-button:hover { background-color: #1d4ed8; transform: translateY(-2px); }"
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_hero07",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Prueba nuestros servicios →",
+                "link": {
+                  "url": "https://www.imagine-cs.com/contacto.html",
+                  "is_external": false
+                },
+                "background_color": "transparent",
+                "button_text_color": "rgba(255,255,255,0.85)",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": 1,
+                  "right": 1,
+                  "bottom": 1,
+                  "left": 1,
+                  "isLinked": true
+                },
+                "border_color": "rgba(255,255,255,0.3)",
+                "border_radius": {
+                  "unit": "px",
+                  "top": 8,
+                  "right": 8,
+                  "bottom": 8,
+                  "left": 8,
+                  "isLinked": true
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 1
+                },
+                "typography_font_weight": "500",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "14",
+                  "right": "28",
+                  "bottom": "14",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "hover_background_color": "rgba(255,255,255,0.08)",
+                "hover_border_color": "rgba(255,255,255,0.6)",
+                "custom_css": ".elementor-element-pg_hero07 .elementor-button { transition: background-color 0.2s ease, border-color 0.2s ease; }"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "pg_sol001",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        },
+        "attributes": {
+          "id": "soluciones"
+        }
+      },
+      "elements": [
+        {
+          "id": "pg_sol002",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "24",
+              "bottom": "0",
+              "left": "24",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "pg_sol003",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Soluciones</p>",
+                "text_color": "#2563eb",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.72
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.18
+                },
+                "typography_text_transform": "uppercase",
+                "align": "center",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "12",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_sol004",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Software diseñado para tu sector",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#0f172a",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 2.25
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.2
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "16",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_sol005",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Herramientas pensadas para los retos reales de tu empresa. Elige la solución que mejor encaja con tu actividad.</p>",
+                "text_color": "#6b7280",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 1.0625
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.7
+                },
+                "align": "center",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "56",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+
+            {
+              "id": "pg_sol_grid",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"display:grid;grid-template-columns:repeat(3,1fr);gap:24px;\">\n\n  <div style=\"background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:32px;transition:box-shadow 0.2s,transform 0.2s;\">\n    <div style=\"width:44px;height:44px;background:#eff6ff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;\">\n      <svg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='#2563eb' stroke-width='2'><path d='M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16'/><rect width='20' height='14' x='2' y='6' rx='2'/></svg>\n    </div>\n    <div style=\"font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#2563eb;margin-bottom:8px;\">Empresas de servicios</div>\n    <h3 style=\"font-size:1.125rem;font-weight:700;color:#0f172a;margin:0 0 12px;\">ERP Servicios</h3>\n    <p style=\"font-size:.9rem;color:#6b7280;line-height:1.7;margin:0 0 20px;\">Gestiona proyectos, equipos, facturación y rentabilidad desde una única plataforma. Para consultorías, ingenierías y despachos de abogados.</p>\n    <a href='https://www.imagine-cs.com/soluciones/erp-servicios.html' style=\"font-size:.9rem;font-weight:600;color:#2563eb;text-decoration:none;\">Más información →</a>\n  </div>\n\n  <div style=\"background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:32px;transition:box-shadow 0.2s,transform 0.2s;\">\n    <div style=\"width:44px;height:44px;background:#eff6ff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;\">\n      <svg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='#2563eb' stroke-width='2'><path d='M12 16h.01'/><path d='M16 16h.01'/><path d='M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z'/><path d='M8 16h.01'/></svg>\n    </div>\n    <div style=\"font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#2563eb;margin-bottom:8px;\">Fabricación e industria</div>\n    <h3 style=\"font-size:1.125rem;font-weight:700;color:#0f172a;margin:0 0 12px;\">ERP Industria</h3>\n    <p style=\"font-size:.9rem;color:#6b7280;line-height:1.7;margin:0 0 20px;\">Control total de producción, stock, compras y cadena de suministro. Conecta planta y oficina en tiempo real.</p>\n    <a href='https://www.imagine-cs.com/soluciones/erp-industria.html' style=\"font-size:.9rem;font-weight:600;color:#2563eb;text-decoration:none;\">Más información →</a>\n  </div>\n\n  <div style=\"background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:32px;transition:box-shadow 0.2s,transform 0.2s;\">\n    <div style=\"width:44px;height:44px;background:#eff6ff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;\">\n      <svg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='#2563eb' stroke-width='2'><path d='M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z'/><path d='M14 2v5a1 1 0 0 0 1 1h5'/><path d='M10 9H8'/><path d='M16 13H8'/><path d='M16 17H8'/></svg>\n    </div>\n    <div style=\"font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#2563eb;margin-bottom:8px;\">Gestión documental</div>\n    <h3 style=\"font-size:1.125rem;font-weight:700;color:#0f172a;margin:0 0 12px;\">iDOC</h3>\n    <p style=\"font-size:.9rem;color:#6b7280;line-height:1.7;margin:0 0 20px;\">Digitaliza, organiza y localiza cualquier documento en segundos. Elimina la documentación física y trabaja en una oficina sin papeles.</p>\n    <a href='https://www.imagine-cs.com/soluciones/idoc.html' style=\"font-size:.9rem;font-weight:600;color:#2563eb;text-decoration:none;\">Más información →</a>\n  </div>\n\n  <div style=\"background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:32px;transition:box-shadow 0.2s,transform 0.2s;\">\n    <div style=\"width:44px;height:44px;background:#eff6ff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;\">\n      <svg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='#2563eb' stroke-width='2'><path d='M5 21v-6'/><path d='M12 21V3'/><path d='M19 21V9'/></svg>\n    </div>\n    <div style=\"font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#2563eb;margin-bottom:8px;\">Contabilidad y finanzas</div>\n    <h3 style=\"font-size:1.125rem;font-weight:700;color:#0f172a;margin:0 0 12px;\">iCont</h3>\n    <p style=\"font-size:.9rem;color:#6b7280;line-height:1.7;margin:0 0 20px;\">Contabilidad automatizada, conciliación bancaria y reporting en tiempo real. Normativa fiscal siempre actualizada.</p>\n    <a href='https://www.imagine-cs.com/soluciones/icont.html' style=\"font-size:.9rem;font-weight:600;color:#2563eb;text-decoration:none;\">Más información →</a>\n  </div>\n\n  <div style=\"background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:32px;transition:box-shadow 0.2s,transform 0.2s;\">\n    <div style=\"width:44px;height:44px;background:#eff6ff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;\">\n      <svg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='#2563eb' stroke-width='2'><path d='M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z'/><path d='m9 12 2 2 4-4'/></svg>\n    </div>\n    <div style=\"font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#2563eb;margin-bottom:8px;\">Digitalización certificada</div>\n    <h3 style=\"font-size:1.125rem;font-weight:700;color:#0f172a;margin:0 0 12px;\">iScanCert</h3>\n    <p style=\"font-size:.9rem;color:#6b7280;line-height:1.7;margin:0 0 20px;\">Digitalización con validez legal de facturas y albaranes. Ahorra espacio, acelera auditorías y garantiza trazabilidad total.</p>\n    <a href='https://www.imagine-cs.com/soluciones/iscancert.html' style=\"font-size:.9rem;font-weight:600;color:#2563eb;text-decoration:none;\">Más información →</a>\n  </div>\n\n  <div style=\"background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:32px;transition:box-shadow 0.2s,transform 0.2s;\">\n    <div style=\"width:44px;height:44px;background:#eff6ff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;\">\n      <svg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='#2563eb' stroke-width='2'><path d='M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2'/><path d='M16 3.128a4 4 0 0 1 0 7.744'/><path d='M22 21v-2a4 4 0 0 0-3-3.87'/><circle cx='9' cy='7' r='4'/></svg>\n    </div>\n    <div style=\"font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#2563eb;margin-bottom:8px;\">Clientes y ventas</div>\n    <h3 style=\"font-size:1.125rem;font-weight:700;color:#0f172a;margin:0 0 12px;\">CRM</h3>\n    <p style=\"font-size:.9rem;color:#6b7280;line-height:1.7;margin:0 0 20px;\">Seguimiento de oportunidades, historial de contacto, presupuestos y pipeline integrados directamente con tu ERP.</p>\n    <a href='https://www.imagine-cs.com/soluciones/crm.html' style=\"font-size:.9rem;font-weight:600;color:#2563eb;text-decoration:none;\">Más información →</a>\n  </div>\n\n  <div style=\"background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:32px;transition:box-shadow 0.2s,transform 0.2s;\">\n    <div style=\"width:44px;height:44px;background:#eff6ff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;\">\n      <svg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='#2563eb' stroke-width='2'><circle cx='12' cy='12' r='10'/><path d='M12 6v6l4 2'/></svg>\n    </div>\n    <div style=\"font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#2563eb;margin-bottom:8px;\">Control horario del personal</div>\n    <h3 style=\"font-size:1.125rem;font-weight:700;color:#0f172a;margin:0 0 12px;\">iWork</h3>\n    <p style=\"font-size:.9rem;color:#6b7280;line-height:1.7;margin:0 0 20px;\">Registra entradas, salidas y ausencias de forma automática y cumple con la normativa laboral.</p>\n    <a href='https://www.imagine-cs.com/soluciones/iwork.html' style=\"font-size:.9rem;font-weight:600;color:#2563eb;text-decoration:none;\">Más información →</a>\n  </div>\n\n  <div style=\"background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:32px;transition:box-shadow 0.2s,transform 0.2s;\">\n    <div style=\"width:44px;height:44px;background:#eff6ff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;\">\n      <svg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='#2563eb' stroke-width='2'><rect width='14' height='20' x='5' y='2' rx='2' ry='2'/><path d='M12 18h.01'/></svg>\n    </div>\n    <div style=\"font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#2563eb;margin-bottom:8px;\">Firma digital</div>\n    <h3 style=\"font-size:1.125rem;font-weight:700;color:#0f172a;margin:0 0 12px;\">iWhatsApp Firmas</h3>\n    <p style=\"font-size:.9rem;color:#6b7280;line-height:1.7;margin:0 0 20px;\">Envía documentos para firma directamente por WhatsApp. Tus clientes firman en segundos desde el móvil, sin apps ni certificados adicionales.</p>\n    <a href='https://www.imagine-cs.com/soluciones/iwhatsapp-firmas.html' style=\"font-size:.9rem;font-weight:600;color:#2563eb;text-decoration:none;\">Más información →</a>\n  </div>\n\n  <div style=\"background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:32px;transition:box-shadow 0.2s,transform 0.2s;\">\n    <div style=\"width:44px;height:44px;background:#eff6ff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;\">\n      <svg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='#2563eb' stroke-width='2'><circle cx='18' cy='5' r='3'/><circle cx='6' cy='12' r='3'/><circle cx='18' cy='19' r='3'/><line x1='8.59' x2='15.42' y1='13.51' y2='17.49'/><line x1='15.41' x2='8.59' y1='6.51' y2='10.49'/></svg>\n    </div>\n    <div style=\"font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#2563eb;margin-bottom:8px;\">Portal para clientes</div>\n    <h3 style=\"font-size:1.125rem;font-weight:700;color:#0f172a;margin:0 0 12px;\">iPublisher</h3>\n    <p style=\"font-size:.9rem;color:#6b7280;line-height:1.7;margin:0 0 20px;\">Portal web para que tus clientes accedan a su documentación sin llamadas ni emails. Facturas, albaranes y contratos disponibles al instante.</p>\n    <a href='https://idocpublisher.imagine-cs.com/iDOCPublisher/' style=\"font-size:.9rem;font-weight:600;color:#2563eb;text-decoration:none;\">Más información →</a>\n  </div>\n\n</div>",
+                "custom_css": ".elementor-element-pg_sol_grid div[style*='background:#f8fafc']:hover { box-shadow: 0 8px 32px rgba(37,99,235,0.10); transform: translateY(-3px); }"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "pg_stmt01",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#0f172a",
+        "padding": {
+          "unit": "px",
+          "top": "96",
+          "right": "0",
+          "bottom": "96",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "pg_stmt02",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "content_position": "middle",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "24",
+              "bottom": "0",
+              "left": "24",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "pg_stmt03",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Lo que nos diferencia</p>",
+                "text_color": "rgba(255,255,255,0.5)",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.72
+                },
+                "typography_font_weight": "600",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.18
+                },
+                "typography_text_transform": "uppercase",
+                "align": "center",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_stmt04",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "No vendemos software.<br><strong>Nos quedamos contigo hasta que funciona.</strong>",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "vw",
+                  "size": 2.8
+                },
+                "typography_font_weight": "300",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.25
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "36",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "custom_css": ".elementor-element-pg_stmt04 strong { font-weight: 700; color: #93c5fd; }"
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_stmt05",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Quiénes somos →",
+                "link": {
+                  "url": "https://www.imagine-cs.com/quienes-somos.html",
+                  "is_external": false
+                },
+                "background_color": "transparent",
+                "button_text_color": "rgba(255,255,255,0.85)",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": 1,
+                  "right": 1,
+                  "bottom": 1,
+                  "left": 1,
+                  "isLinked": true
+                },
+                "border_color": "rgba(255,255,255,0.3)",
+                "border_radius": {
+                  "unit": "px",
+                  "top": 8,
+                  "right": 8,
+                  "bottom": 8,
+                  "left": 8,
+                  "isLinked": true
+                },
+                "typography_font_family": "Inter",
+                "typography_font_weight": "500",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "24",
+                  "bottom": "12",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "align": "center",
+                "custom_css": ".elementor-element-pg_stmt05 .elementor-button { transition: background-color 0.2s ease, border-color 0.2s ease; } .elementor-element-pg_stmt05 .elementor-button:hover { background-color: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.5); }"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "pg_prob01",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#f8fafc",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "pg_prob02",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "24",
+              "bottom": "0",
+              "left": "24",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "pg_prob03",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Por qué nos eligen</p>",
+                "text_color": "#2563eb",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.72
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.18
+                },
+                "typography_text_transform": "uppercase",
+                "align": "center",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "12",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_prob04",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "La mayoría de empresas llegan a nosotros con los mismos tres problemas",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#0f172a",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 2.0
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.2
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "12",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_prob05",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Si te identificas con alguno, ya sabes por qué estás aquí.</p>",
+                "text_color": "#6b7280",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 1.0
+                },
+                "align": "center",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "48",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pg_prob06",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#f8fafc",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "custom",
+        "custom_gap": {
+          "unit": "px",
+          "size": 24
+        }
+      },
+      "elements": [
+        {
+          "id": "pg_prob07",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "12",
+              "bottom": "0",
+              "left": "24",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "pg_prob08",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background:#ffffff;border:1px solid #e2e8f0;border-radius:12px;padding:36px;\">\n  <div style=\"width:44px;height:44px;background:#eff6ff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;\">\n    <svg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='#2563eb' stroke-width='2'><path d='M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z'/><path d='M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12'/><path d='M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17'/></svg>\n  </div>\n  <h3 style=\"font-size:1.125rem;font-weight:700;color:#0f172a;margin:0 0 12px;line-height:1.4;\">&ldquo;Tenemos demasiadas herramientas que no se hablan entre sí&rdquo;</h3>\n  <p style=\"font-size:.9rem;color:#6b7280;line-height:1.75;margin:0;\">Un programa para contabilidad, otro para almacén, otro para documentos, y el email para el resto. Cada cierre de mes es un puzzle que alguien tiene que resolver a mano.</p>\n</div>",
+                "custom_css": ".elementor-element-pg_prob08 { animation: fadeInUp 0.6s ease both; } @keyframes fadeInUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "pg_prob09",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "12",
+              "bottom": "0",
+              "left": "12",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "pg_prob10",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background:#ffffff;border:1px solid #e2e8f0;border-radius:12px;padding:36px;\">\n  <div style=\"width:44px;height:44px;background:#eff6ff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;\">\n    <svg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='#2563eb' stroke-width='2'><path d='M12 6v6l4 2'/><path d='M20 12v5'/><path d='M20 21h.01'/><path d='M21.25 8.2A10 10 0 1 0 16 21.16'/></svg>\n  </div>\n  <h3 style=\"font-size:1.125rem;font-weight:700;color:#0f172a;margin:0 0 12px;line-height:1.4;\">&ldquo;Perdemos horas en tareas que debería hacer el software&rdquo;</h3>\n  <p style=\"font-size:.9rem;color:#6b7280;line-height:1.75;margin:0;\">Introducir datos dos veces, buscar documentos por carpetas de red, hacer informes copiando y pegando en Excel. Tu equipo vale más que eso.</p>\n</div>",
+                "custom_css": ".elementor-element-pg_prob10 { animation: fadeInUp 0.6s 0.15s ease both; }"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "pg_prob11",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "24",
+              "bottom": "0",
+              "left": "12",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "pg_prob12",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background:#ffffff;border:1px solid #e2e8f0;border-radius:12px;padding:36px;\">\n  <div style=\"width:44px;height:44px;background:#eff6ff;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;\">\n    <svg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='#2563eb' stroke-width='2'><circle cx='12' cy='12' r='10'/><path d='M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3'/><path d='M12 17h.01'/></svg>\n  </div>\n  <h3 style=\"font-size:1.125rem;font-weight:700;color:#0f172a;margin:0 0 12px;line-height:1.4;\">&ldquo;Cambiamos de software y nos quedamos solos&rdquo;</h3>\n  <p style=\"font-size:.9rem;color:#6b7280;line-height:1.75;margin:0;\">La implantación fue bien, pero cuando surgieron problemas reales el proveedor desapareció. Llevas meses esperando que alguien coja el teléfono.</p>\n</div>",
+                "custom_css": ".elementor-element-pg_prob12 { animation: fadeInUp 0.6s 0.30s ease both; }"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "pg_stat01",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#1e293b",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "0",
+          "bottom": "60",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "pg_stat02",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "content_position": "middle"
+          },
+          "elements": [
+            {
+              "id": "pg_stat03",
+              "elType": "widget",
+              "widgetType": "counter",
+              "settings": {
+                "starting_number": 0,
+                "ending_number": 30,
+                "suffix": "+",
+                "title": "Años de experiencia",
+                "number_color": "#ffffff",
+                "title_color": "rgba(255,255,255,0.6)",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 3.0
+                },
+                "typography_font_weight": "800",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Inter",
+                "title_typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.9375
+                },
+                "title_typography_font_weight": "500",
+                "duration": 2000,
+                "align": "center"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "pg_stat04",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "content_position": "middle",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "0",
+              "right": "1",
+              "bottom": "0",
+              "left": "1",
+              "isLinked": false
+            },
+            "border_color": "rgba(255,255,255,0.1)"
+          },
+          "elements": [
+            {
+              "id": "pg_stat05",
+              "elType": "widget",
+              "widgetType": "counter",
+              "settings": {
+                "starting_number": 0,
+                "ending_number": 70,
+                "suffix": "+",
+                "title": "Empresas clientes",
+                "number_color": "#ffffff",
+                "title_color": "rgba(255,255,255,0.6)",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 3.0
+                },
+                "typography_font_weight": "800",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Inter",
+                "title_typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.9375
+                },
+                "title_typography_font_weight": "500",
+                "duration": 2000,
+                "align": "center"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "pg_stat06",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "content_position": "middle"
+          },
+          "elements": [
+            {
+              "id": "pg_stat07",
+              "elType": "widget",
+              "widgetType": "counter",
+              "settings": {
+                "starting_number": 0,
+                "ending_number": 20,
+                "suffix": "+",
+                "title": "Sectores de actividad",
+                "number_color": "#ffffff",
+                "title_color": "rgba(255,255,255,0.6)",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 3.0
+                },
+                "typography_font_weight": "800",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Inter",
+                "title_typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.9375
+                },
+                "title_typography_font_weight": "500",
+                "duration": 2000,
+                "align": "center"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "pg_caro01",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "padding": {
+          "unit": "px",
+          "top": "48",
+          "right": "0",
+          "bottom": "48",
+          "left": "0",
+          "isLinked": false
+        },
+        "overflow": "hidden"
+      },
+      "elements": [
+        {
+          "id": "pg_caro02",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "pg_caro03",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Empresas que ya confían en nosotros</p>",
+                "text_color": "#6b7280",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.72
+                },
+                "typography_font_weight": "600",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.1
+                },
+                "typography_text_transform": "uppercase",
+                "align": "center",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "32",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_caro04",
+              "elType": "widget",
+              "widgetType": "image-carousel",
+              "settings": {
+                "carousel": [
+                  {"_id": "lg01", "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/anagraf.png", "alt": "Anagraf"}},
+                  {"_id": "lg02", "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/materia-holding.png", "alt": "Materia Holding"}},
+                  {"_id": "lg03", "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/morella-nuts.png", "alt": "La Morella Nuts"}},
+                  {"_id": "lg04", "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/cecamagan.svg", "alt": "Ceca Magán"}},
+                  {"_id": "lg05", "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/travill.png", "alt": "Travill"}},
+                  {"_id": "lg06", "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/anfele.jpg", "alt": "Anfele"}},
+                  {"_id": "lg07", "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/adrasa.png", "alt": "Adrasa"}},
+                  {"_id": "lg08", "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/argaex.jpg", "alt": "Argaex"}},
+                  {"_id": "lg09", "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/afarvi.svg", "alt": "Afarvi"}},
+                  {"_id": "lg10", "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/rodacal.png", "alt": "Grupo Rodacal"}},
+                  {"_id": "lg11", "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/quars-andorra.png", "alt": "Grup Quars Andorra"}}
+                ],
+                "slides_to_show": 5,
+                "slides_to_scroll": 1,
+                "autoplay": "yes",
+                "autoplay_speed": 2500,
+                "infinite": "yes",
+                "effect": "slide",
+                "speed": 800,
+                "arrows": "no",
+                "dots": "no",
+                "pause_on_hover": "yes",
+                "image_size": "medium",
+                "custom_css": ".elementor-element-pg_caro04 .slick-track { display: flex; align-items: center; } .elementor-element-pg_caro04 img { filter: grayscale(100%); opacity: 0.5; transition: filter 0.3s ease, opacity 0.3s ease; } .elementor-element-pg_caro04 img:hover { filter: grayscale(0%); opacity: 1; }"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "pg_test01",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#f8fafc",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        },
+        "attributes": {
+          "id": "clientes"
+        }
+      },
+      "elements": [
+        {
+          "id": "pg_test02",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "24",
+              "bottom": "0",
+              "left": "24",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "pg_test03",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Empresas que nos recomiendan</p>",
+                "text_color": "#2563eb",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.72
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.18
+                },
+                "typography_text_transform": "uppercase",
+                "align": "center",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "12",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_test04",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Lo que dicen quienes ya dieron el paso",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#0f172a",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 2.25
+                },
+                "typography_font_weight": "700",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "12",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_test05",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Empresas de referencia en sus sectores comparten su experiencia real con las soluciones de Imagine.</p>",
+                "text_color": "#6b7280",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 1.0
+                },
+                "align": "center",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "48",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_test06",
+              "elType": "widget",
+              "widgetType": "testimonial-carousel",
+              "settings": {
+                "slides": [
+                  {
+                    "_id": "ts01",
+                    "content": "Es un programa de fácil manejo, rápido y muy completo. Nos ayuda en tiempo real a ver la situación de la empresa, lo que lo convierte en una aplicación muy importante para cualquier toma de decisiones. El servicio técnico es rápido y muy eficiente.",
+                    "name": "Grupo Rodacal",
+                    "title": "Fabricación y distribución de productos químicos",
+                    "image": {"url": "", "alt": "Grupo Rodacal"}
+                  },
+                  {
+                    "_id": "ts02",
+                    "content": "La implantación del ERP Imagine ha sido un punto de inflexión para nuestra compañía. Tras 6 meses de uso, hemos mejorado en todos los aspectos y dado el giro hacia la digitalización. Ahora tenemos un cuadro de mandos que nos permite gobernar la empresa.",
+                    "name": "Adrasa",
+                    "title": "Productos químicos para el sector textil",
+                    "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/adrasa-300x63.jpg", "alt": "Adrasa"}
+                  },
+                  {
+                    "_id": "ts03",
+                    "content": "La implantación del ECM de Gestión Despachos Legal y Tributario —con ERP de gestión, CRM, ERP financiero y Gestión Documental de IMAGINE— ha supuesto para el Despacho un avance trascendental en muchos aspectos.",
+                    "name": "Ceca Magán Abogados",
+                    "title": "Despacho jurídico y tributario",
+                    "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/ceca-300x159.jpg", "alt": "Ceca Magán Abogados"}
+                  },
+                  {
+                    "_id": "ts04",
+                    "content": "Tras la inserción de iDOC, hemos podido establecer un mayor control sobre los documentos: permisos de lectura, edición y descarga; control de fechas de modificación por usuario; y comprobación a primera vista de los documentos con firma digital.",
+                    "name": "Afarvi",
+                    "title": "Gestión documental · iDOC",
+                    "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/afarvi.png", "alt": "Afarvi"}
+                  },
+                  {
+                    "_id": "ts05",
+                    "content": "Una de las principales razones para elegir el ERP de Imagine ha sido el control total de la trazabilidad de productos —de ventas a compras a través de todo el proceso de transformación— y el funcionamiento automático de coste real.",
+                    "name": "Anfele",
+                    "title": "ERP Alimentación",
+                    "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/anfele-testimonio-imagine-consulting.jpg", "alt": "Anfele"}
+                  },
+                  {
+                    "_id": "ts06",
+                    "content": "La gestión documental de IMAGINE permite gestionar de forma más rápida, sencilla y segura un volumen mucho mayor de documentación, siempre disponible en soporte digital. Con tales medios, a los abogados sólo nos queda aplicar nuestra experiencia para la defensa de nuestros clientes.",
+                    "name": "GRBD Abogados",
+                    "title": "Despacho de abogados",
+                    "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/grdb-abogados.jpg", "alt": "GRBD Abogados"}
+                  }
+                ],
+                "autoplay": "no",
+                "slide_to_show": 3,
+                "slide_to_show_tablet": 2,
+                "slide_to_show_mobile": 1,
+                "navigation": "arrows",
+                "speed": 500,
+                "infinite": "yes",
+                "content_color": "#334155",
+                "name_title_color": "#0f172a",
+                "role_color": "#6b7280",
+                "name_title_typography_font_family": "Inter",
+                "name_title_typography_font_weight": "700",
+                "name_title_typography_font_size": {"unit": "rem", "size": 1.0},
+                "content_typography_font_family": "Inter",
+                "content_typography_font_size": {"unit": "rem", "size": 0.9375},
+                "content_typography_line_height": {"unit": "em", "size": 1.7},
+                "content_typography_font_style": "italic",
+                "item_border_radius": {"unit": "px", "top": 12, "right": 12, "bottom": 12, "left": 12},
+                "item_background_color": "#ffffff",
+                "item_border_border": "solid",
+                "item_border_width": {"unit": "px", "top": 1, "right": 1, "bottom": 1, "left": 1},
+                "item_border_color": "#e2e8f0",
+                "item_padding": {"unit": "px", "top": "32", "right": "32", "bottom": "32", "left": "32"},
+                "custom_css": ".elementor-element-pg_test06 .elementor-testimonial { transition: box-shadow 0.2s ease, transform 0.2s ease; } .elementor-element-pg_test06 .elementor-testimonial:hover { box-shadow: 0 8px 32px rgba(0,0,0,0.08); transform: translateY(-2px); }"
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_test07",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Quiero resultados como estos",
+                "link": {
+                  "url": "https://www.imagine-cs.com/contacto.html",
+                  "is_external": false
+                },
+                "background_color": "#2563eb",
+                "button_text_color": "#ffffff",
+                "border_radius": {
+                  "unit": "px",
+                  "top": 8,
+                  "right": 8,
+                  "bottom": 8,
+                  "left": 8,
+                  "isLinked": true
+                },
+                "typography_font_family": "Inter",
+                "typography_font_size": {"unit": "rem", "size": 1.0},
+                "typography_font_weight": "600",
+                "text_padding": {"unit": "px", "top": "14", "right": "28", "bottom": "14", "left": "28", "isLinked": false},
+                "align": "center",
+                "_margin": {"unit": "px", "top": "40", "right": "0", "bottom": "0", "left": "0", "isLinked": false}
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "pg_blog01",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        },
+        "attributes": {
+          "id": "blog"
+        }
+      },
+      "elements": [
+        {
+          "id": "pg_blog02",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "24",
+              "bottom": "0",
+              "left": "24",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "pg_blog03",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Blog &amp; recursos</p>",
+                "text_color": "#2563eb",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {"unit": "rem", "size": 0.72},
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {"unit": "em", "size": 0.18},
+                "typography_text_transform": "uppercase",
+                "align": "center",
+                "_margin": {"unit": "px", "top": "0", "right": "0", "bottom": "12", "left": "0", "isLinked": false}
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_blog04",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Ideas prácticas para tu empresa",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#0f172a",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {"unit": "rem", "size": 2.25},
+                "typography_font_weight": "700",
+                "_margin": {"unit": "px", "top": "0", "right": "0", "bottom": "12", "left": "0", "isLinked": false}
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_blog05",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Artículos, guías y casos de éxito para sacar el máximo partido a la tecnología de gestión.</p>",
+                "text_color": "#6b7280",
+                "typography_font_family": "Inter",
+                "typography_font_size": {"unit": "rem", "size": 1.0},
+                "align": "center",
+                "_margin": {"unit": "px", "top": "0", "right": "0", "bottom": "48", "left": "0", "isLinked": false}
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pg_blog06",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "custom",
+        "custom_gap": {"unit": "px", "size": 24}
+      },
+      "elements": [
+        {
+          "id": "pg_blog07",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {"unit": "px", "top": "0", "right": "12", "bottom": "0", "left": "24", "isLinked": false}
+          },
+          "elements": [
+            {
+              "id": "pg_blog08",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/GEDSA-areas-transformacion-digital-empresas-1-1200x704-1.jpg", "alt": "Cómo digitalizar una empresa paso a paso en 2026"},
+                "image_size": "full",
+                "link_to": "custom",
+                "link": {"url": "https://www.imagine-cs.com/blog/como-digitalizar-una-empresa-paso-a-paso-en-2026.html"},
+                "caption_source": "none",
+                "border_radius": {"unit": "px", "top": 12, "right": 12, "bottom": 0, "left": 0},
+                "custom_css": ".elementor-element-pg_blog08 img { transition: transform 0.4s ease; } .elementor-element-pg_blog08:hover img { transform: scale(1.04); } .elementor-element-pg_blog08 { overflow: hidden; border-radius: 12px 12px 0 0; }"
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_blog09",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background:#fff;border:1px solid #e2e8f0;border-top:none;border-radius:0 0 12px 12px;padding:24px;'><div style='display:flex;align-items:center;gap:8px;margin-bottom:12px;'><span style='font-size:.75rem;font-weight:600;color:#2563eb;text-transform:uppercase;letter-spacing:.08em;'>Noticias</span><span style='color:#cbd5e1;'>·</span><span style='font-size:.75rem;color:#94a3b8;'>2 abril 2026</span></div><h3 style='font-size:1.125rem;font-weight:700;color:#0f172a;line-height:1.35;margin:0 0 10px;'>Cómo digitalizar una empresa paso a paso en 2026</h3><p style='font-size:.875rem;color:#6b7280;line-height:1.65;margin:0 0 16px;'>La digitalización empresarial ya no es una opción, es una necesidad. Descubre cómo hacerlo sin perder el ritmo de negocio.</p><a href='https://www.imagine-cs.com/blog/como-digitalizar-una-empresa-paso-a-paso-en-2026.html' style='font-size:.875rem;font-weight:600;color:#2563eb;text-decoration:none;'>Leer artículo →</a></div>",
+                "custom_css": ".elementor-element-pg_blog09 { animation: fadeInUp 0.6s ease both; } @keyframes fadeInUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "pg_blog10",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {"unit": "px", "top": "0", "right": "12", "bottom": "0", "left": "12", "isLinked": false}
+          },
+          "elements": [
+            {
+              "id": "pg_blog11",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/The-businessman-who-operates-a-smartphone-177039305-scaled.jpg", "alt": "Imagine Mobile: alas para tu departamento comercial"},
+                "image_size": "full",
+                "link_to": "custom",
+                "link": {"url": "https://www.imagine-cs.com/blog/imagine-mobile-alas-para-tu-departamento-comercial.html"},
+                "border_radius": {"unit": "px", "top": 12, "right": 12, "bottom": 0, "left": 0},
+                "custom_css": ".elementor-element-pg_blog11 img { transition: transform 0.4s ease; } .elementor-element-pg_blog11:hover img { transform: scale(1.04); } .elementor-element-pg_blog11 { overflow: hidden; border-radius: 12px 12px 0 0; }"
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_blog12",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background:#fff;border:1px solid #e2e8f0;border-top:none;border-radius:0 0 12px 12px;padding:24px;'><div style='display:flex;align-items:center;gap:8px;margin-bottom:12px;'><span style='font-size:.75rem;font-weight:600;color:#2563eb;text-transform:uppercase;letter-spacing:.08em;'>Otras soluciones</span><span style='color:#cbd5e1;'>·</span><span style='font-size:.75rem;color:#94a3b8;'>11 marzo 2026</span></div><h3 style='font-size:1.125rem;font-weight:700;color:#0f172a;line-height:1.35;margin:0 0 10px;'>Imagine Mobile: alas para tu departamento comercial</h3><p style='font-size:.875rem;color:#6b7280;line-height:1.65;margin:0 0 16px;'>Accede a tus aplicaciones Imagine desde el móvil. Gestiona agendas, registra actividades y mantén los datos actualizados en tiempo real.</p><a href='https://www.imagine-cs.com/blog/imagine-mobile-alas-para-tu-departamento-comercial.html' style='font-size:.875rem;font-weight:600;color:#2563eb;text-decoration:none;'>Leer artículo →</a></div>",
+                "custom_css": ".elementor-element-pg_blog12 { animation: fadeInUp 0.6s 0.15s ease both; }"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "pg_blog13",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {"unit": "px", "top": "0", "right": "24", "bottom": "0", "left": "12", "isLinked": false}
+          },
+          "elements": [
+            {
+              "id": "pg_blog14",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {"url": "https://www.imagine-cs.com/OLD/wp-content/uploads/PORTADAS-SERVIDORES.png", "alt": "Servidores físicos vs. servidores en la nube"},
+                "image_size": "full",
+                "link_to": "custom",
+                "link": {"url": "https://www.imagine-cs.com/blog/servidores-fisicos-vs-servidores-en-la-nube.html"},
+                "border_radius": {"unit": "px", "top": 12, "right": 12, "bottom": 0, "left": 0},
+                "custom_css": ".elementor-element-pg_blog14 img { transition: transform 0.4s ease; } .elementor-element-pg_blog14:hover img { transform: scale(1.04); } .elementor-element-pg_blog14 { overflow: hidden; border-radius: 12px 12px 0 0; }"
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_blog15",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style='background:#fff;border:1px solid #e2e8f0;border-top:none;border-radius:0 0 12px 12px;padding:24px;'><div style='display:flex;align-items:center;gap:8px;margin-bottom:12px;'><span style='font-size:.75rem;font-weight:600;color:#2563eb;text-transform:uppercase;letter-spacing:.08em;'>Hardware</span><span style='color:#cbd5e1;'>·</span><span style='font-size:.75rem;color:#94a3b8;'>20 febrero 2026</span></div><h3 style='font-size:1.125rem;font-weight:700;color:#0f172a;line-height:1.35;margin:0 0 10px;'>Servidores físicos vs. servidores en la nube: ¿qué opción es mejor para tu empresa?</h3><p style='font-size:.875rem;color:#6b7280;line-height:1.65;margin:0 0 16px;'>Una decisión estratégica que afecta a costes, escalabilidad, seguridad y continuidad del negocio.</p><a href='https://www.imagine-cs.com/blog/servidores-fisicos-vs-servidores-en-la-nube.html' style='font-size:.875rem;font-weight:600;color:#2563eb;text-decoration:none;'>Leer artículo →</a></div>",
+                "custom_css": ".elementor-element-pg_blog15 { animation: fadeInUp 0.6s 0.30s ease both; }"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pg_blog16",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "padding": {"unit": "px", "top": "40", "right": "0", "bottom": "80", "left": "0", "isLinked": false}
+      },
+      "elements": [
+        {
+          "id": "pg_blog17",
+          "elType": "column",
+          "settings": {"_column_size": 100},
+          "elements": [
+            {
+              "id": "pg_blog18",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Ver todos los artículos",
+                "link": {"url": "https://www.imagine-cs.com/blog/index.html", "is_external": false},
+                "background_color": "transparent",
+                "button_text_color": "#2563eb",
+                "border_border": "solid",
+                "border_width": {"unit": "px", "top": 2, "right": 2, "bottom": 2, "left": 2, "isLinked": true},
+                "border_color": "#2563eb",
+                "border_radius": {"unit": "px", "top": 8, "right": 8, "bottom": 8, "left": 8, "isLinked": true},
+                "typography_font_family": "Inter",
+                "typography_font_weight": "600",
+                "text_padding": {"unit": "px", "top": "12", "right": "24", "bottom": "12", "left": "24", "isLinked": false},
+                "align": "center",
+                "hover_background_color": "#2563eb",
+                "hover_color": "#ffffff",
+                "custom_css": ".elementor-element-pg_blog18 .elementor-button { transition: background-color 0.2s ease, color 0.2s ease; }"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "pg_kitd01",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "padding": {"unit": "px", "top": "32", "right": "0", "bottom": "32", "left": "0", "isLinked": false}
+      },
+      "elements": [
+        {
+          "id": "pg_kitd02",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "padding": {"unit": "px", "top": "0", "right": "24", "bottom": "0", "left": "24", "isLinked": false}
+          },
+          "elements": [
+            {
+              "id": "pg_kitd03",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://www.imagine-cs.com/OLD/wp-content/uploads/CONBANDERA_KITDIGITAL-1024x95.png",
+                  "alt": "Programa Kit Digital financiado por los fondos Next Generation del Mecanismo de Recuperación y Resiliencia"
+                },
+                "image_size": "full",
+                "align": "center"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "pg_cta001",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#1e293b",
+        "padding": {
+          "unit": "px",
+          "top": "96",
+          "right": "0",
+          "bottom": "96",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "pg_cta002",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "content_position": "middle",
+            "padding": {"unit": "px", "top": "0", "right": "24", "bottom": "0", "left": "24", "isLinked": false}
+          },
+          "elements": [
+            {
+              "id": "pg_cta003",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>El siguiente paso</p>",
+                "text_color": "#93c5fd",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {"unit": "rem", "size": 0.72},
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {"unit": "em", "size": 0.18},
+                "typography_text_transform": "uppercase",
+                "align": "center",
+                "_margin": {"unit": "px", "top": "0", "right": "0", "bottom": "20", "left": "0", "isLinked": false}
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_cta004",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "¿Y si en 30 minutos compruebas cómo quedaría tu empresa?",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {"unit": "rem", "size": 2.5},
+                "typography_font_weight": "700",
+                "typography_line_height": {"unit": "em", "size": 1.2},
+                "_margin": {"unit": "px", "top": "0", "right": "0", "bottom": "20", "left": "0", "isLinked": false}
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_cta005",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Sin PowerPoints ni demos genéricas. Te mostramos el software con tus procesos, tus datos y tus problemas reales encima de la mesa.</p>",
+                "text_color": "rgba(255,255,255,0.6)",
+                "typography_font_family": "Inter",
+                "typography_font_size": {"unit": "rem", "size": 1.0625},
+                "typography_line_height": {"unit": "em", "size": 1.7},
+                "align": "center",
+                "_margin": {"unit": "px", "top": "0", "right": "0", "bottom": "36", "left": "0", "isLinked": false}
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_cta006",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Fija tu demo",
+                "link": {"url": "https://www.imagine-cs.com/contacto.html", "is_external": false},
+                "background_color": "#2563eb",
+                "button_text_color": "#ffffff",
+                "border_radius": {"unit": "px", "top": 8, "right": 8, "bottom": 8, "left": 8, "isLinked": true},
+                "typography_font_family": "Inter",
+                "typography_font_size": {"unit": "rem", "size": 1.0},
+                "typography_font_weight": "600",
+                "text_padding": {"unit": "px", "top": "14", "right": "28", "bottom": "14", "left": "28", "isLinked": false},
+                "align": "center",
+                "_margin": {"unit": "px", "top": "0", "right": "12", "bottom": "0", "left": "0", "isLinked": false},
+                "hover_background_color": "#1d4ed8",
+                "custom_css": ".elementor-element-pg_cta006 .elementor-button { transition: background-color 0.2s ease, transform 0.15s ease; } .elementor-element-pg_cta006 .elementor-button:hover { transform: translateY(-2px); }"
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_cta007",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "📞 Llámanos ahora",
+                "link": {"url": "tel:+34964270090", "is_external": false},
+                "background_color": "transparent",
+                "button_text_color": "#ffffff",
+                "border_border": "solid",
+                "border_width": {"unit": "px", "top": 2, "right": 2, "bottom": 2, "left": 2, "isLinked": true},
+                "border_color": "rgba(255,255,255,0.4)",
+                "border_radius": {"unit": "px", "top": 8, "right": 8, "bottom": 8, "left": 8, "isLinked": true},
+                "typography_font_family": "Inter",
+                "typography_font_size": {"unit": "rem", "size": 1.0},
+                "typography_font_weight": "600",
+                "text_padding": {"unit": "px", "top": "14", "right": "28", "bottom": "14", "left": "28", "isLinked": false},
+                "align": "center",
+                "hover_background_color": "rgba(255,255,255,0.08)",
+                "custom_css": ".elementor-element-pg_cta007 .elementor-button { transition: background-color 0.2s ease, border-color 0.2s ease; } .elementor-element-pg_cta007 .elementor-button:hover { border-color: rgba(255,255,255,0.7); }"
+              },
+              "elements": []
+            },
+            {
+              "id": "pg_cta008",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Sin permanencia · Soporte en español</p>",
+                "text_color": "rgba(255,255,255,0.35)",
+                "typography_font_family": "Inter",
+                "typography_font_size": {"unit": "rem", "size": 0.825},
+                "align": "center",
+                "_margin": {"unit": "px", "top": "20", "right": "0", "bottom": "0", "left": "0", "isLinked": false}
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+
+  ],
+  "page_settings": {
+    "hide_title": "yes",
+    "template": "elementor_canvas"
+  }
+}

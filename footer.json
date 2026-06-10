@@ -1,0 +1,454 @@
+{
+  "version": "0.4",
+  "title": "Footer — Imagine Software",
+  "type": "footer",
+  "content": [
+    {
+      "id": "ftr10001",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#0f172a",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "48",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "ftr10002",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "content_position": "top",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "40",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "ftr10003",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://www.imagine-cs.com/OLD/wp-content/uploads/2020/02/Diseno-sin-titulo-1.png",
+                  "alt": "Imagine"
+                },
+                "image_size": "custom",
+                "image_custom_dimension": {
+                  "width": 120,
+                  "height": ""
+                },
+                "align": "left",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "16",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "ftr10004",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Software de gestión empresarial para industria y servicios. 30 años ayudando a empresas a crecer con tecnología a su medida.</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.875
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.75
+                },
+                "text_color": "rgba(255,255,255,0.5)",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "ftr10005",
+              "elType": "widget",
+              "widgetType": "social-icons",
+              "settings": {
+                "social_icon_list": [
+                  {
+                    "_id": "soc01",
+                    "social_icon": {"value": "fab fa-linkedin-in", "library": "fa-brands"},
+                    "link": {"url": "https://www.linkedin.com/company/imagine-software", "is_external": true},
+                    "item_icon_color": "custom",
+                    "item_icon_primary_color": "#ffffff",
+                    "item_icon_secondary_color": "#2563eb"
+                  },
+                  {
+                    "_id": "soc02",
+                    "social_icon": {"value": "fab fa-youtube", "library": "fa-brands"},
+                    "link": {"url": "https://www.youtube.com/@imaginesoftware", "is_external": true},
+                    "item_icon_color": "custom",
+                    "item_icon_primary_color": "#ffffff",
+                    "item_icon_secondary_color": "#2563eb"
+                  },
+                  {
+                    "_id": "soc03",
+                    "social_icon": {"value": "fab fa-x-twitter", "library": "fa-brands"},
+                    "link": {"url": "https://x.com/ImagineLPM", "is_external": true},
+                    "item_icon_color": "custom",
+                    "item_icon_primary_color": "#ffffff",
+                    "item_icon_secondary_color": "#2563eb"
+                  }
+                ],
+                "icon_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "icon_spacing": {
+                  "unit": "px",
+                  "size": 8
+                },
+                "shape": "circle",
+                "icon_primary_color": "rgba(255,255,255,0.15)",
+                "icon_secondary_color": "#ffffff",
+                "hover_primary_color": "#2563eb",
+                "hover_secondary_color": "#ffffff",
+                "custom_css": ".elementor-element-ftr10005 .elementor-social-icon { transition: background-color 0.2s ease; }"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "ftr10006",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "content_position": "top"
+          },
+          "elements": [
+            {
+              "id": "ftr10007",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Soluciones",
+                "header_size": "h5",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.875
+                },
+                "typography_font_weight": "600",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.05
+                },
+                "typography_text_transform": "uppercase",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "16",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "ftr10008",
+              "elType": "widget",
+              "widgetType": "nav-menu",
+              "settings": {
+                "menu": "menu-soluciones-footer",
+                "layout": "vertical",
+                "color_menu_item": "rgba(255,255,255,0.6)",
+                "color_menu_item_hover": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.9375
+                },
+                "typography_font_weight": "400",
+                "item_gap": {
+                  "unit": "px",
+                  "size": 10
+                },
+                "custom_css": ".elementor-element-ftr10008 .e-nav-menu__item { transition: color 0.2s ease; padding: 4px 0; } .elementor-element-ftr10008 .e-nav-menu__item:hover { color: #ffffff; }"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "ftr10009",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "content_position": "top"
+          },
+          "elements": [
+            {
+              "id": "ftr10010",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Empresa",
+                "header_size": "h5",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.875
+                },
+                "typography_font_weight": "600",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.05
+                },
+                "typography_text_transform": "uppercase",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "16",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "ftr10011",
+              "elType": "widget",
+              "widgetType": "nav-menu",
+              "settings": {
+                "menu": "menu-empresa-footer",
+                "layout": "vertical",
+                "color_menu_item": "rgba(255,255,255,0.6)",
+                "color_menu_item_hover": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.9375
+                },
+                "typography_font_weight": "400",
+                "item_gap": {
+                  "unit": "px",
+                  "size": 10
+                },
+                "custom_css": ".elementor-element-ftr10011 .e-nav-menu__item { transition: color 0.2s ease; padding: 4px 0; } .elementor-element-ftr10011 .e-nav-menu__item:hover { color: #ffffff; }"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "ftr10012",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "content_position": "top"
+          },
+          "elements": [
+            {
+              "id": "ftr10013",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Contacto",
+                "header_size": "h5",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.875
+                },
+                "typography_font_weight": "600",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.05
+                },
+                "typography_text_transform": "uppercase",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "16",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "ftr10014",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "settings": {
+                "icon_list": [
+                  {
+                    "_id": "ct01",
+                    "text": "964 27 00 90",
+                    "link": {"url": "tel:+34964270090"},
+                    "icon": {"value": "fas fa-phone", "library": "fa-solid"}
+                  },
+                  {
+                    "_id": "ct02",
+                    "text": "suconsultor@imagineconsulting.es",
+                    "link": {"url": "mailto:suconsultor@imagineconsulting.es"},
+                    "icon": {"value": "fas fa-envelope", "library": "fa-solid"}
+                  },
+                  {
+                    "_id": "ct03",
+                    "text": "Calle Radio Castellón, 5 · Piso 3\n12003 Castellón de la Plana",
+                    "link": {"url": ""},
+                    "icon": {"value": "fas fa-map-marker-alt", "library": "fa-solid"}
+                  }
+                ],
+                "space_between": {
+                  "unit": "px",
+                  "size": 10
+                },
+                "icon_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "icon_color": "rgba(255,255,255,0.4)",
+                "text_color": "rgba(255,255,255,0.6)",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.875
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6
+                },
+                "custom_css": ".elementor-element-ftr10014 .elementor-icon-list-item a { transition: color 0.2s ease; } .elementor-element-ftr10014 .elementor-icon-list-item a:hover { color: #ffffff; }"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ftr20001",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#0a0f1e",
+        "padding": {
+          "unit": "px",
+          "top": "20",
+          "right": "0",
+          "bottom": "20",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "rgba(255,255,255,0.08)"
+      },
+      "elements": [
+        {
+          "id": "ftr20002",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "content_position": "middle"
+          },
+          "elements": [
+            {
+              "id": "ftr20003",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>© 2026 Imagine Software — Todos los derechos reservados</p>",
+                "text_color": "rgba(255,255,255,0.35)",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.825
+                }
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "ftr20004",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "content_position": "middle"
+          },
+          "elements": [
+            {
+              "id": "ftr20005",
+              "elType": "widget",
+              "widgetType": "nav-menu",
+              "settings": {
+                "menu": "menu-legal",
+                "layout": "horizontal",
+                "color_menu_item": "rgba(255,255,255,0.4)",
+                "color_menu_item_hover": "rgba(255,255,255,0.8)",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "rem",
+                  "size": 0.825
+                },
+                "align": "right",
+                "item_gap": {
+                  "unit": "px",
+                  "size": 20
+                },
+                "custom_css": ".elementor-element-ftr20005 { text-align: right; } .elementor-element-ftr20005 .e-nav-menu__item { transition: color 0.2s ease; }"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {}
+}
